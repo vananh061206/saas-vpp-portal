@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 <div class="box">
-  <h3>Khai báo khách hàng SaaS mới</h3>
+  <h3>Khai báo khách hàng mới</h3>
   <form method="post">
     <label>Mã khách (slug)</label><input name="slug" placeholder="khach1" required>
     <label>Tên doanh nghiệp</label><input name="company_name" placeholder="Công ty VPP Ánh Dương" required>
