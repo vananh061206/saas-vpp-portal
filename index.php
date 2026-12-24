@@ -43,7 +43,7 @@ $logs = $pdo->query("
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <title>SaaS Control Portal - Quản lý văn phòng phẩm</title>
+  <title>Cửa hàng văn phòng phẩm</title>
   <style>
     body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; }
     header { background: #0f172a; color: #fff; padding: 18px 32px; display: flex; justify-content: space-between; align-items: center; }
@@ -65,8 +65,7 @@ $logs = $pdo->query("
 <body>
 <header>
   <div>
-    <h2 style="margin:0">Hệ thống Quản trị SaaS — Văn phòng phẩm</h2>
-    <small>Kiến trúc Silo trên Microsoft Azure (Mỗi khách hàng 1 App Service & 1 MySQL độc lập)</small>
+    <h2 style="margin:0">Cửa hàng văn phòng phẩm</h2>
   </div>
   <a href="add_tenant.php">+ Khai báo khách hàng mới</a>
 </header>
@@ -122,7 +121,7 @@ $logs = $pdo->query("
   </div>
 
   <div class="card">
-    <h3 style="margin-top:0">Lịch sử thanh toán & nâng cấp gói</h3>
+    <h3 style="margin-top:0">Lịch sử thanh toán và nâng cấp gói</h3>
     <table>
       <tr><th>Thời gian</th><th>Khách hàng</th><th>Thay đổi gói</th><th>Số tiền</th><th>Mã GD</th><th>Trạng thái</th></tr>
       <?php foreach ($orders as $o): ?>
@@ -139,7 +138,7 @@ $logs = $pdo->query("
   </div>
 
   <div class="card">
-    <h3 style="margin-top:0">Nhật ký cập nhật / Migration DB</h3>
+    <h3 style="margin-top:0">Nhật ký cập nhật</h3>
     <table>
       <tr><th>Thời gian</th><th>Khách hàng</th><th>Hành động</th><th>Chi tiết</th></tr>
       <?php foreach ($logs as $l): ?>
